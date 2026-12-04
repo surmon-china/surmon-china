@@ -2,12 +2,12 @@
   "packages": [
     {
       "downloads": {
-        "monthly": 1042332,
-        "weekly": 223198
+        "monthly": 1055169,
+        "weekly": 230796
       },
       "dependents": "662",
-      "updated": "2026-12-02T11:36:34.744Z",
-      "searchScore": 76.51665,
+      "updated": "2026-12-03T11:12:26.205Z",
+      "searchScore": 77.646454,
       "package": {
         "name": "vue-codemirror",
         "keywords": [
@@ -39,7 +39,7 @@
         }
       },
       "score": {
-        "final": 76.51665,
+        "final": 77.646454,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -56,8 +56,8 @@
         "weekly": 53238
       },
       "dependents": "886",
-      "updated": "2026-12-02T11:35:46.236Z",
-      "searchScore": 76.052635,
+      "updated": "2026-12-03T11:05:22.998Z",
+      "searchScore": 75.32951,
       "package": {
         "name": "vue-quill-editor",
         "keywords": [
@@ -91,7 +91,7 @@
         }
       },
       "score": {
-        "final": 76.052635,
+        "final": 75.32951,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -108,8 +108,8 @@
         "weekly": 46805
       },
       "dependents": "525",
-      "updated": "2026-12-02T11:36:13.186Z",
-      "searchScore": 69.4015,
+      "updated": "2026-12-03T11:02:26.047Z",
+      "searchScore": 70.7667,
       "package": {
         "name": "vue-awesome-swiper",
         "keywords": [
@@ -142,7 +142,7 @@
         }
       },
       "score": {
-        "final": 69.4015,
+        "final": 70.7667,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -155,63 +155,12 @@
     },
     {
       "downloads": {
-        "monthly": 61062,
-        "weekly": 14614
-      },
-      "dependents": "209",
-      "updated": "2026-12-02T11:35:34.341Z",
-      "searchScore": 66.154305,
-      "package": {
-        "name": "vue-video-player",
-        "keywords": [
-          "vue-video-player",
-          "vue video player",
-          "video player",
-          "vue player",
-          "vue video"
-        ],
-        "version": "6.0.0",
-        "description": "Video.js component for Vue",
-        "sanitized_name": "vue-video-player",
-        "publisher": {
-          "email": "surmon.me@gmail.com",
-          "username": "surmon"
-        },
-        "maintainers": [
-          {
-            "email": "surmon.me@gmail.com",
-            "username": "surmon"
-          }
-        ],
-        "license": "MIT",
-        "date": "2022-08-14T15:59:42.393Z",
-        "links": {
-          "homepage": "https://github.com/surmon-china/videojs-player",
-          "repository": "git+https://github.com/surmon-china/videojs-player.git",
-          "bugs": "https://github.com/surmon-china/videojs-player/issues",
-          "npm": "https://www.npmjs.com/package/vue-video-player"
-        }
-      },
-      "score": {
-        "final": 66.154305,
-        "detail": {
-          "popularity": 1,
-          "quality": 1,
-          "maintenance": 1
-        }
-      },
-      "flags": {
-        "insecure": 0
-      }
-    },
-    {
-      "downloads": {
-        "monthly": 121604,
-        "weekly": 31048
+        "monthly": 121850,
+        "weekly": 30734
       },
       "dependents": "34",
-      "updated": "2026-12-02T11:42:16.729Z",
-      "searchScore": 64.91838,
+      "updated": "2026-12-03T11:09:21.223Z",
+      "searchScore": 67.22904,
       "package": {
         "name": "@videojs-player/vue",
         "keywords": [
@@ -244,7 +193,58 @@
         }
       },
       "score": {
-        "final": 64.91838,
+        "final": 67.22904,
+        "detail": {
+          "popularity": 1,
+          "quality": 1,
+          "maintenance": 1
+        }
+      },
+      "flags": {
+        "insecure": 0
+      }
+    },
+    {
+      "downloads": {
+        "monthly": 61062,
+        "weekly": 14614
+      },
+      "dependents": "209",
+      "updated": "2026-12-03T11:03:48.719Z",
+      "searchScore": 65.99448,
+      "package": {
+        "name": "vue-video-player",
+        "keywords": [
+          "vue-video-player",
+          "vue video player",
+          "video player",
+          "vue player",
+          "vue video"
+        ],
+        "version": "6.0.0",
+        "description": "Video.js component for Vue",
+        "sanitized_name": "vue-video-player",
+        "publisher": {
+          "email": "surmon.me@gmail.com",
+          "username": "surmon"
+        },
+        "maintainers": [
+          {
+            "email": "surmon.me@gmail.com",
+            "username": "surmon"
+          }
+        ],
+        "license": "MIT",
+        "date": "2022-08-14T15:59:42.393Z",
+        "links": {
+          "homepage": "https://github.com/surmon-china/videojs-player",
+          "repository": "git+https://github.com/surmon-china/videojs-player.git",
+          "bugs": "https://github.com/surmon-china/videojs-player/issues",
+          "npm": "https://www.npmjs.com/package/vue-video-player"
+        }
+      },
+      "score": {
+        "final": 65.99448,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -262,7 +262,7 @@
       },
       "dependents": "2",
       "updated": "2026-11-30T23:56:17.820Z",
-      "searchScore": 44.49069,
+      "searchScore": 45.36587,
       "package": {
         "name": "mongodb-data-api",
         "keywords": [
@@ -293,7 +293,7 @@
         }
       },
       "score": {
-        "final": 44.49069,
+        "final": 45.36587,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -311,7 +311,7 @@
       },
       "dependents": "4",
       "updated": "2026-11-30T15:36:35.908Z",
-      "searchScore": 43.547935,
+      "searchScore": 44.864388,
       "package": {
         "name": "@videojs-player/react",
         "keywords": [
@@ -344,7 +344,7 @@
         }
       },
       "score": {
-        "final": 43.547935,
+        "final": 44.864388,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -362,7 +362,7 @@
       },
       "dependents": "6",
       "updated": "2026-12-02T20:06:14.416Z",
-      "searchScore": 30.249043,
+      "searchScore": 30.66717,
       "package": {
         "name": "vue-touch-ripple",
         "keywords": [
@@ -393,7 +393,7 @@
         }
       },
       "score": {
-        "final": 30.249043,
+        "final": 30.66717,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -411,7 +411,7 @@
       },
       "dependents": "2",
       "updated": "2026-12-03T00:41:31.745Z",
-      "searchScore": 25.958738,
+      "searchScore": 26.31756,
       "package": {
         "name": "simple-netease-cloud-music",
         "keywords": [
@@ -443,7 +443,7 @@
         }
       },
       "score": {
-        "final": 25.958738,
+        "final": 26.31756,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -461,7 +461,7 @@
       },
       "dependents": "1",
       "updated": "2026-12-01T15:56:33.139Z",
-      "searchScore": 25.699688,
+      "searchScore": 26.02593,
       "package": {
         "name": "wonderful-bing-wallpaper",
         "keywords": [
@@ -495,7 +495,7 @@
         }
       },
       "score": {
-        "final": 25.699688,
+        "final": 26.02593,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -513,7 +513,7 @@
       },
       "dependents": 0,
       "updated": "2026-12-03T01:11:19.719Z",
-      "searchScore": 24.440386,
+      "searchScore": 24.77822,
       "package": {
         "name": "emoji-233333",
         "keywords": [
@@ -546,7 +546,7 @@
         }
       },
       "score": {
-        "final": 24.440386,
+        "final": 24.77822,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -564,7 +564,7 @@
       },
       "dependents": 0,
       "updated": "2026-12-01T00:16:10.026Z",
-      "searchScore": 23.63004,
+      "searchScore": 24.094868,
       "package": {
         "name": "veact",
         "keywords": [
@@ -598,7 +598,7 @@
         }
       },
       "score": {
-        "final": 23.63004,
+        "final": 24.094868,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -616,7 +616,7 @@
       },
       "dependents": 0,
       "updated": "2026-12-02T09:11:35.243Z",
-      "searchScore": 22.752914,
+      "searchScore": 23.558445,
       "package": {
         "name": "vuniversal",
         "keywords": [
@@ -647,7 +647,7 @@
         }
       },
       "score": {
-        "final": 22.752914,
+        "final": 23.558445,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -665,7 +665,7 @@
       },
       "dependents": 0,
       "updated": "2026-12-02T14:26:43.216Z",
-      "searchScore": 22.393295,
+      "searchScore": 23.070244,
       "package": {
         "name": "naivebayes",
         "keywords": [],
@@ -689,7 +689,7 @@
         }
       },
       "score": {
-        "final": 22.393295,
+        "final": 23.070244,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -707,7 +707,7 @@
       },
       "dependents": "10",
       "updated": "2026-12-01T19:36:36.656Z",
-      "searchScore": 22.352568,
+      "searchScore": 22.63632,
       "package": {
         "name": "vue-drag-zone",
         "keywords": [
@@ -739,7 +739,7 @@
         }
       },
       "score": {
-        "final": 22.352568,
+        "final": 22.63632,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -757,7 +757,7 @@
       },
       "dependents": 0,
       "updated": "2026-12-01T19:01:24.457Z",
-      "searchScore": 19.547186,
+      "searchScore": 19.795326,
       "package": {
         "name": "veact-use",
         "keywords": [
@@ -789,7 +789,7 @@
         }
       },
       "score": {
-        "final": 19.547186,
+        "final": 19.795326,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -807,7 +807,7 @@
       },
       "dependents": 0,
       "updated": "2026-12-02T18:46:19.839Z",
-      "searchScore": 15.438361,
+      "searchScore": 15.905063,
       "package": {
         "name": "vue-stacks-editor",
         "keywords": [
@@ -838,7 +838,7 @@
         }
       },
       "score": {
-        "final": 15.438361,
+        "final": 15.905063,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -856,7 +856,7 @@
       },
       "dependents": 0,
       "updated": "2026-11-30T22:06:19.230Z",
-      "searchScore": 14.971658,
+      "searchScore": 15.266167,
       "package": {
         "name": "@fox-finder/base",
         "keywords": [],
@@ -883,7 +883,7 @@
         }
       },
       "score": {
-        "final": 14.971658,
+        "final": 15.266167,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -901,7 +901,7 @@
       },
       "dependents": 0,
       "updated": "2026-12-02T09:11:27.462Z",
-      "searchScore": 13.570108,
+      "searchScore": 14.050536,
       "package": {
         "name": "player.ts",
         "keywords": [],
@@ -925,7 +925,7 @@
         }
       },
       "score": {
-        "final": 13.570108,
+        "final": 14.050536,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -938,24 +938,24 @@
     }
   ],
   "downloads": {
-    "vue-codemirror": 20319622,
-    "vue-quill-editor": 16605091,
-    "vue-awesome-swiper": 29132081,
-    "vue-video-player": 5101798,
-    "@videojs-player/vue": 2552337,
-    "mongodb-data-api": 71389,
-    "@videojs-player/react": 105309,
-    "vue-touch-ripple": 84962,
-    "simple-netease-cloud-music": 14491,
-    "wonderful-bing-wallpaper": 8616,
-    "emoji-233333": 10569,
-    "veact": 8675,
-    "vuniversal": 3001,
-    "naivebayes": 5080,
-    "vue-drag-zone": 19090,
-    "veact-use": 3489,
-    "vue-stacks-editor": 377,
-    "@fox-finder/base": 740,
-    "player.ts": 499
+    "vue-codemirror": 20368756,
+    "vue-quill-editor": 16616620,
+    "vue-awesome-swiper": 29139735,
+    "@videojs-player/vue": 2557127,
+    "vue-video-player": 5104844,
+    "mongodb-data-api": 71490,
+    "@videojs-player/react": 105455,
+    "vue-touch-ripple": 84969,
+    "simple-netease-cloud-music": 14523,
+    "wonderful-bing-wallpaper": 8636,
+    "emoji-233333": 10592,
+    "veact": 8692,
+    "vuniversal": 3018,
+    "naivebayes": 5083,
+    "vue-drag-zone": 19101,
+    "veact-use": 3500,
+    "vue-stacks-editor": 380,
+    "@fox-finder/base": 744,
+    "player.ts": 500
   }
 }

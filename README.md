@@ -30,6 +30,8 @@
   </i>
 </h3>
 
+<p align="center"><samp>-</samp></p>
+
 <h4 align="center">
   <samp>
     I'm also building <a href="https://tipitaka.ai" title="Tipitaka.ai">Tipitaka.ai</a>, bringing Buddhist wisdom to the world through AI.

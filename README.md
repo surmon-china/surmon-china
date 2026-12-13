@@ -30,7 +30,7 @@
   </i>
 </h3>
 
-<h6 align="center" dir="auto"><span>──────────────────────────────────────</span></h6>
+<h6 align="center" dir="auto"><span>───────────────────────────</span></h6>
 
 <h4 align="center">
   <i><samp>I'm also building <a href="https://tipitaka.ai" title="Tipitaka.ai">Tipitaka.ai</a>, bringing</samp></i>

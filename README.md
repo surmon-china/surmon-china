@@ -38,7 +38,7 @@
   <i><samp>Buddhist wisdom to the world through AI.</samp></i>
 </h4>
 
-<p align="center"><samp>/</samp></p>
+<p align="center"><samp>⏤</samp></p>
 
 <p align="center">
   <a href="#"><img

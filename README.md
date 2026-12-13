@@ -30,7 +30,7 @@
   </i>
 </h3>
 
-<h3 align="center">☸️</h3>
+<h3 align="center">-</h3>
 
 <h4 align="center">
   <i><samp>I'm also building <a href="https://tipitaka.ai" title="Tipitaka.ai">Tipitaka.ai</a>, bringing</samp></i>

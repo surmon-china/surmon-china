@@ -31,9 +31,11 @@
 </h3>
 
 <h4 align="center">
+  <a href="#"><img src="./widgets/transparent.png" height="22" width="22" /></a>
   <i><samp>I'm also building <a href="https://tipitaka.ai" title="Tipitaka.ai">Tipitaka.ai</a>, bringing</samp></i>
   <span>&nbsp;☸️&nbsp;</span>
   <i><samp>Buddhist wisdom to the world through AI.</samp></i>
+  <a href="#"><img src="./widgets/transparent.png" height="22" width="22" /></a>
 </h4>
 
 <p align="center"><samp>/</samp></p>

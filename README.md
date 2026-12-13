@@ -30,15 +30,13 @@
   </i>
 </h3>
 
-<h6 align="center" dir="auto"><span>───────────────────────────</span></h6>
-
 <h4 align="center">
   <i><samp>I'm also building <a href="https://tipitaka.ai" title="Tipitaka.ai">Tipitaka.ai</a>, bringing</samp></i>
   <span>&nbsp;☸️&nbsp;</span>
   <i><samp>Buddhist wisdom to the world through AI.</samp></i>
 </h4>
 
-<p align="center"><samp>⏤</samp></p>
+<p align="center"><samp>/</samp></p>
 
 <p align="center">
   <a href="#"><img

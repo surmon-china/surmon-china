@@ -2,12 +2,12 @@
   "packages": [
     {
       "downloads": {
-        "monthly": 1124351,
-        "weekly": 228366
+        "monthly": 1105458,
+        "weekly": 214604
       },
-      "dependents": "662",
-      "updated": "2026-12-26T07:14:46.528Z",
-      "searchScore": 77.93428,
+      "dependents": "663",
+      "updated": "2026-12-27T06:44:23.311Z",
+      "searchScore": 77.91161,
       "package": {
         "name": "vue-codemirror",
         "keywords": [
@@ -39,7 +39,7 @@
         }
       },
       "score": {
-        "final": 77.93428,
+        "final": 77.91161,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -52,12 +52,12 @@
     },
     {
       "downloads": {
-        "monthly": 236211,
-        "weekly": 48836
+        "monthly": 223322,
+        "weekly": 45183
       },
       "dependents": "885",
-      "updated": "2026-12-26T07:15:23.685Z",
-      "searchScore": 75.69931,
+      "updated": "2026-12-27T06:49:33.624Z",
+      "searchScore": 75.452835,
       "package": {
         "name": "vue-quill-editor",
         "keywords": [
@@ -91,7 +91,7 @@
         }
       },
       "score": {
-        "final": 75.69931,
+        "final": 75.452835,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -108,8 +108,8 @@
         "weekly": 43652
       },
       "dependents": "526",
-      "updated": "2026-12-26T07:22:02.968Z",
-      "searchScore": 70.21344,
+      "updated": "2026-12-27T06:40:40.232Z",
+      "searchScore": 69.65154,
       "package": {
         "name": "vue-awesome-swiper",
         "keywords": [
@@ -142,7 +142,7 @@
         }
       },
       "score": {
-        "final": 70.21344,
+        "final": 69.65154,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -155,63 +155,12 @@
     },
     {
       "downloads": {
-        "monthly": 70941,
-        "weekly": 17352
-      },
-      "dependents": "209",
-      "updated": "2026-12-26T07:15:22.952Z",
-      "searchScore": 68.17782,
-      "package": {
-        "name": "vue-video-player",
-        "keywords": [
-          "vue-video-player",
-          "vue video player",
-          "video player",
-          "vue player",
-          "vue video"
-        ],
-        "version": "6.0.0",
-        "description": "Video.js component for Vue",
-        "sanitized_name": "vue-video-player",
-        "publisher": {
-          "email": "surmon.me@gmail.com",
-          "username": "surmon"
-        },
-        "maintainers": [
-          {
-            "email": "surmon.me@gmail.com",
-            "username": "surmon"
-          }
-        ],
-        "license": "MIT",
-        "date": "2022-08-14T15:59:42.393Z",
-        "links": {
-          "homepage": "https://github.com/surmon-china/videojs-player",
-          "repository": "git+https://github.com/surmon-china/videojs-player.git",
-          "bugs": "https://github.com/surmon-china/videojs-player/issues",
-          "npm": "https://www.npmjs.com/package/vue-video-player"
-        }
-      },
-      "score": {
-        "final": 68.17782,
-        "detail": {
-          "popularity": 1,
-          "quality": 1,
-          "maintenance": 1
-        }
-      },
-      "flags": {
-        "insecure": 0
-      }
-    },
-    {
-      "downloads": {
-        "monthly": 126467,
-        "weekly": 26455
+        "monthly": 124134,
+        "weekly": 24761
       },
       "dependents": "35",
-      "updated": "2026-12-26T07:15:23.715Z",
-      "searchScore": 67.56596,
+      "updated": "2026-12-27T06:45:16.177Z",
+      "searchScore": 68.616066,
       "package": {
         "name": "@videojs-player/vue",
         "keywords": [
@@ -244,7 +193,58 @@
         }
       },
       "score": {
-        "final": 67.56596,
+        "final": 68.616066,
+        "detail": {
+          "popularity": 1,
+          "quality": 1,
+          "maintenance": 1
+        }
+      },
+      "flags": {
+        "insecure": 0
+      }
+    },
+    {
+      "downloads": {
+        "monthly": 70941,
+        "weekly": 17352
+      },
+      "dependents": "209",
+      "updated": "2026-12-26T07:15:22.952Z",
+      "searchScore": 68.50045,
+      "package": {
+        "name": "vue-video-player",
+        "keywords": [
+          "vue-video-player",
+          "vue video player",
+          "video player",
+          "vue player",
+          "vue video"
+        ],
+        "version": "6.0.0",
+        "description": "Video.js component for Vue",
+        "sanitized_name": "vue-video-player",
+        "publisher": {
+          "email": "surmon.me@gmail.com",
+          "username": "surmon"
+        },
+        "maintainers": [
+          {
+            "email": "surmon.me@gmail.com",
+            "username": "surmon"
+          }
+        ],
+        "license": "MIT",
+        "date": "2022-08-14T15:59:42.393Z",
+        "links": {
+          "homepage": "https://github.com/surmon-china/videojs-player",
+          "repository": "git+https://github.com/surmon-china/videojs-player.git",
+          "bugs": "https://github.com/surmon-china/videojs-player/issues",
+          "npm": "https://www.npmjs.com/package/vue-video-player"
+        }
+      },
+      "score": {
+        "final": 68.50045,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -262,7 +262,7 @@
       },
       "dependents": "4",
       "updated": "2026-12-21T15:51:25.844Z",
-      "searchScore": 47.530544,
+      "searchScore": 47.733727,
       "package": {
         "name": "@videojs-player/react",
         "keywords": [
@@ -295,7 +295,7 @@
         }
       },
       "score": {
-        "final": 47.530544,
+        "final": 47.733727,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -313,7 +313,7 @@
       },
       "dependents": "2",
       "updated": "2026-12-22T00:11:24.930Z",
-      "searchScore": 44.1879,
+      "searchScore": 43.834282,
       "package": {
         "name": "mongodb-data-api",
         "keywords": [
@@ -344,7 +344,7 @@
         }
       },
       "score": {
-        "final": 44.1879,
+        "final": 43.834282,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -362,7 +362,7 @@
       },
       "dependents": "6",
       "updated": "2026-12-23T20:21:14.774Z",
-      "searchScore": 34.81758,
+      "searchScore": 34.852062,
       "package": {
         "name": "vue-touch-ripple",
         "keywords": [
@@ -393,7 +393,7 @@
         }
       },
       "score": {
-        "final": 34.81758,
+        "final": 34.852062,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -411,7 +411,7 @@
       },
       "dependents": 0,
       "updated": "2026-12-26T11:56:14.523Z",
-      "searchScore": 29.534044,
+      "searchScore": 29.563295,
       "package": {
         "name": "@surmon/text-language-detector",
         "keywords": [
@@ -451,7 +451,7 @@
         }
       },
       "score": {
-        "final": 29.534044,
+        "final": 29.563295,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -469,7 +469,7 @@
       },
       "dependents": "2",
       "updated": "2026-12-24T01:21:19.935Z",
-      "searchScore": 29.51452,
+      "searchScore": 29.54375,
       "package": {
         "name": "simple-netease-cloud-music",
         "keywords": [
@@ -501,7 +501,7 @@
         }
       },
       "score": {
-        "final": 29.51452,
+        "final": 29.54375,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -519,7 +519,7 @@
       },
       "dependents": "1",
       "updated": "2026-12-22T16:11:29.237Z",
-      "searchScore": 28.923145,
+      "searchScore": 29.0214,
       "package": {
         "name": "wonderful-bing-wallpaper",
         "keywords": [
@@ -553,7 +553,7 @@
         }
       },
       "score": {
-        "final": 28.923145,
+        "final": 29.0214,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -571,7 +571,7 @@
       },
       "dependents": 0,
       "updated": "2026-12-22T00:56:28.081Z",
-      "searchScore": 28.239073,
+      "searchScore": 28.013086,
       "package": {
         "name": "veact",
         "keywords": [
@@ -605,7 +605,7 @@
         }
       },
       "score": {
-        "final": 28.239073,
+        "final": 28.013086,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -623,7 +623,7 @@
       },
       "dependents": "10",
       "updated": "2026-12-22T19:51:23.486Z",
-      "searchScore": 27.129202,
+      "searchScore": 27.221363,
       "package": {
         "name": "vue-drag-zone",
         "keywords": [
@@ -655,7 +655,7 @@
         }
       },
       "score": {
-        "final": 27.129202,
+        "final": 27.221363,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -673,7 +673,7 @@
       },
       "dependents": 0,
       "updated": "2026-12-24T01:26:18.975Z",
-      "searchScore": 27.078669,
+      "searchScore": 27.105488,
       "package": {
         "name": "emoji-233333",
         "keywords": [
@@ -706,7 +706,7 @@
         }
       },
       "score": {
-        "final": 27.078669,
+        "final": 27.105488,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -724,7 +724,7 @@
       },
       "dependents": 0,
       "updated": "2026-12-23T09:26:31.690Z",
-      "searchScore": 25.744604,
+      "searchScore": 26.188837,
       "package": {
         "name": "vuniversal",
         "keywords": [
@@ -755,7 +755,7 @@
         }
       },
       "score": {
-        "final": 25.744604,
+        "final": 26.188837,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -773,7 +773,7 @@
       },
       "dependents": 0,
       "updated": "2026-12-23T14:41:13.810Z",
-      "searchScore": 25.474726,
+      "searchScore": 25.583624,
       "package": {
         "name": "naivebayes",
         "keywords": [],
@@ -797,7 +797,7 @@
         }
       },
       "score": {
-        "final": 25.474726,
+        "final": 25.583624,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -815,7 +815,7 @@
       },
       "dependents": 0,
       "updated": "2026-12-22T19:16:17.491Z",
-      "searchScore": 25.08649,
+      "searchScore": 25.171713,
       "package": {
         "name": "veact-use",
         "keywords": [
@@ -847,7 +847,7 @@
         }
       },
       "score": {
-        "final": 25.08649,
+        "final": 25.171713,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -860,39 +860,36 @@
     },
     {
       "downloads": {
-        "monthly": 37,
-        "weekly": 6
+        "monthly": 35,
+        "weekly": 10
       },
       "dependents": 0,
-      "updated": "2026-12-21T22:21:30.405Z",
-      "searchScore": 18.136702,
+      "updated": "2026-12-23T09:26:28.150Z",
+      "searchScore": 18.141193,
       "package": {
-        "name": "@fox-finder/base",
+        "name": "player.ts",
         "keywords": [],
         "version": "0.0.1",
-        "description": "Base modules for @fox-finder",
-        "sanitized_name": "@fox-finder/base",
+        "description": "",
+        "sanitized_name": "player-ts",
         "publisher": {
-          "email": "surmon@foxmail.com",
+          "email": "surmon.me@gmail.com",
           "username": "surmon"
         },
         "maintainers": [
           {
-            "email": "surmon@foxmail.com",
+            "email": "surmon.me@gmail.com",
             "username": "surmon"
           }
         ],
         "license": "MIT",
-        "date": "2019-09-01T17:35:39.471Z",
+        "date": "2022-07-31T20:28:43.940Z",
         "links": {
-          "homepage": "https://github.com/fox-finder/FoxBase#readme",
-          "repository": "git+https://github.com/fox-finder/FoxBase.git",
-          "bugs": "https://github.com/fox-finder/FoxBase/issues",
-          "npm": "https://www.npmjs.com/package/@fox-finder/base"
+          "npm": "https://www.npmjs.com/package/player.ts"
         }
       },
       "score": {
-        "final": 18.136702,
+        "final": 18.141193,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -910,7 +907,7 @@
       },
       "dependents": 0,
       "updated": "2026-12-23T19:01:28.892Z",
-      "searchScore": 17.947313,
+      "searchScore": 18.024035,
       "package": {
         "name": "vue-stacks-editor",
         "keywords": [
@@ -941,7 +938,7 @@
         }
       },
       "score": {
-        "final": 17.947313,
+        "final": 18.024035,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -954,36 +951,39 @@
     },
     {
       "downloads": {
-        "monthly": 35,
-        "weekly": 10
+        "monthly": 37,
+        "weekly": 6
       },
       "dependents": 0,
-      "updated": "2026-12-23T09:26:28.150Z",
-      "searchScore": 17.833471,
+      "updated": "2026-12-21T22:21:30.405Z",
+      "searchScore": 17.99156,
       "package": {
-        "name": "player.ts",
+        "name": "@fox-finder/base",
         "keywords": [],
         "version": "0.0.1",
-        "description": "",
-        "sanitized_name": "player-ts",
+        "description": "Base modules for @fox-finder",
+        "sanitized_name": "@fox-finder/base",
         "publisher": {
-          "email": "surmon.me@gmail.com",
+          "email": "surmon@foxmail.com",
           "username": "surmon"
         },
         "maintainers": [
           {
-            "email": "surmon.me@gmail.com",
+            "email": "surmon@foxmail.com",
             "username": "surmon"
           }
         ],
         "license": "MIT",
-        "date": "2022-07-31T20:28:43.940Z",
+        "date": "2019-09-01T17:35:39.471Z",
         "links": {
-          "npm": "https://www.npmjs.com/package/player.ts"
+          "homepage": "https://github.com/fox-finder/FoxBase#readme",
+          "repository": "git+https://github.com/fox-finder/FoxBase.git",
+          "bugs": "https://github.com/fox-finder/FoxBase/issues",
+          "npm": "https://www.npmjs.com/package/@fox-finder/base"
         }
       },
       "score": {
-        "final": 17.833471,
+        "final": 17.99156,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -996,25 +996,25 @@
     }
   ],
   "downloads": {
-    "vue-codemirror": 21352066,
-    "vue-quill-editor": 16818679,
-    "vue-awesome-swiper": 29316110,
-    "vue-video-player": 5166812,
-    "@videojs-player/vue": 2664164,
-    "@videojs-player/react": 109931,
-    "mongodb-data-api": 74229,
-    "vue-touch-ripple": 85700,
-    "@surmon/text-language-detector": 300,
-    "simple-netease-cloud-music": 14876,
-    "wonderful-bing-wallpaper": 8866,
-    "veact": 8890,
-    "vue-drag-zone": 19220,
-    "emoji-233333": 10788,
-    "vuniversal": 3147,
-    "naivebayes": 5212,
-    "veact-use": 3598,
-    "@fox-finder/base": 771,
+    "vue-codemirror": 21367576,
+    "vue-quill-editor": 16821062,
+    "vue-awesome-swiper": 29318582,
+    "@videojs-player/vue": 2666176,
+    "vue-video-player": 5167386,
+    "@videojs-player/react": 110136,
+    "mongodb-data-api": 74254,
+    "vue-touch-ripple": 85703,
+    "@surmon/text-language-detector": 318,
+    "simple-netease-cloud-music": 14906,
+    "wonderful-bing-wallpaper": 8876,
+    "veact": 8909,
+    "vue-drag-zone": 19226,
+    "emoji-233333": 10803,
+    "vuniversal": 3155,
+    "naivebayes": 5219,
+    "veact-use": 3606,
+    "player.ts": 537,
     "vue-stacks-editor": 411,
-    "player.ts": 535
+    "@fox-finder/base": 773
   }
 }

@@ -2,62 +2,12 @@
   "packages": [
     {
       "downloads": {
-        "monthly": 1096603,
-        "weekly": 210017
-      },
-      "dependents": "664",
-      "updated": "2026-12-30T09:45:28.615Z",
-      "searchScore": 78.30171,
-      "package": {
-        "name": "vue-codemirror",
-        "keywords": [
-          "vue-codemirror",
-          "vue codemirror",
-          "vue code editor",
-          "web IDE vue"
-        ],
-        "version": "6.1.1",
-        "description": "CodeMirror code editor component for Vue",
-        "sanitized_name": "vue-codemirror",
-        "publisher": {
-          "email": "surmon.me@gmail.com",
-          "username": "surmon"
-        },
-        "maintainers": [
-          {
-            "email": "surmon.me@gmail.com",
-            "username": "surmon"
-          }
-        ],
-        "license": "MIT",
-        "date": "2022-08-27T19:38:24.292Z",
-        "links": {
-          "homepage": "https://github.surmon.me/vue-codemirror",
-          "repository": "git+https://github.com/surmon-china/vue-codemirror.git",
-          "bugs": "https://github.com/surmon-china/vue-codemirror/issues",
-          "npm": "https://www.npmjs.com/package/vue-codemirror"
-        }
-      },
-      "score": {
-        "final": 78.30171,
-        "detail": {
-          "popularity": 1,
-          "quality": 1,
-          "maintenance": 1
-        }
-      },
-      "flags": {
-        "insecure": 0
-      }
-    },
-    {
-      "downloads": {
         "monthly": 221616,
         "weekly": 42719
       },
       "dependents": "885",
       "updated": "2026-12-30T09:44:33.153Z",
-      "searchScore": 75.019684,
+      "searchScore": 76.07833,
       "package": {
         "name": "vue-quill-editor",
         "keywords": [
@@ -91,7 +41,57 @@
         }
       },
       "score": {
-        "final": 75.019684,
+        "final": 76.07833,
+        "detail": {
+          "popularity": 1,
+          "quality": 1,
+          "maintenance": 1
+        }
+      },
+      "flags": {
+        "insecure": 0
+      }
+    },
+    {
+      "downloads": {
+        "monthly": 1096603,
+        "weekly": 210017
+      },
+      "dependents": "664",
+      "updated": "2026-12-30T09:45:28.615Z",
+      "searchScore": 75.699844,
+      "package": {
+        "name": "vue-codemirror",
+        "keywords": [
+          "vue-codemirror",
+          "vue codemirror",
+          "vue code editor",
+          "web IDE vue"
+        ],
+        "version": "6.1.1",
+        "description": "CodeMirror code editor component for Vue",
+        "sanitized_name": "vue-codemirror",
+        "publisher": {
+          "email": "surmon.me@gmail.com",
+          "username": "surmon"
+        },
+        "maintainers": [
+          {
+            "email": "surmon.me@gmail.com",
+            "username": "surmon"
+          }
+        ],
+        "license": "MIT",
+        "date": "2022-08-27T19:38:24.292Z",
+        "links": {
+          "homepage": "https://github.surmon.me/vue-codemirror",
+          "repository": "git+https://github.com/surmon-china/vue-codemirror.git",
+          "bugs": "https://github.com/surmon-china/vue-codemirror/issues",
+          "npm": "https://www.npmjs.com/package/vue-codemirror"
+        }
+      },
+      "score": {
+        "final": 75.699844,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -109,7 +109,7 @@
       },
       "dependents": "526",
       "updated": "2026-12-30T09:45:18.274Z",
-      "searchScore": 68.08961,
+      "searchScore": 68.95626,
       "package": {
         "name": "vue-awesome-swiper",
         "keywords": [
@@ -142,7 +142,7 @@
         }
       },
       "score": {
-        "final": 68.08961,
+        "final": 68.95626,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -160,7 +160,7 @@
       },
       "dependents": "209",
       "updated": "2026-12-30T09:43:17.516Z",
-      "searchScore": 66.28441,
+      "searchScore": 66.62347,
       "package": {
         "name": "vue-video-player",
         "keywords": [
@@ -193,7 +193,7 @@
         }
       },
       "score": {
-        "final": 66.28441,
+        "final": 66.62347,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -211,7 +211,7 @@
       },
       "dependents": "35",
       "updated": "2026-12-30T09:47:23.101Z",
-      "searchScore": 64.098175,
+      "searchScore": 64.48762,
       "package": {
         "name": "@videojs-player/vue",
         "keywords": [
@@ -244,7 +244,7 @@
         }
       },
       "score": {
-        "final": 64.098175,
+        "final": 64.48762,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -262,7 +262,7 @@
       },
       "dependents": "4",
       "updated": "2026-12-28T15:56:26.141Z",
-      "searchScore": 47.02529,
+      "searchScore": 47.29443,
       "package": {
         "name": "@videojs-player/react",
         "keywords": [
@@ -295,7 +295,7 @@
         }
       },
       "score": {
-        "final": 47.02529,
+        "final": 47.29443,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -313,7 +313,7 @@
       },
       "dependents": "2",
       "updated": "2026-12-29T00:16:17.727Z",
-      "searchScore": 42.99702,
+      "searchScore": 43.544292,
       "package": {
         "name": "mongodb-data-api",
         "keywords": [
@@ -344,7 +344,7 @@
         }
       },
       "score": {
-        "final": 42.99702,
+        "final": 43.544292,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -357,12 +357,12 @@
     },
     {
       "downloads": {
-        "monthly": 739,
-        "weekly": 199
+        "monthly": 810,
+        "weekly": 156
       },
       "dependents": "6",
-      "updated": "2026-12-23T20:21:14.774Z",
-      "searchScore": 35.047886,
+      "updated": "2026-12-30T20:26:31.874Z",
+      "searchScore": 34.407444,
       "package": {
         "name": "vue-touch-ripple",
         "keywords": [
@@ -393,7 +393,161 @@
         }
       },
       "score": {
-        "final": 35.047886,
+        "final": 34.407444,
+        "detail": {
+          "popularity": 1,
+          "quality": 1,
+          "maintenance": 1
+        }
+      },
+      "flags": {
+        "insecure": 0
+      }
+    },
+    {
+      "downloads": {
+        "monthly": 377,
+        "weekly": 97
+      },
+      "dependents": "2",
+      "updated": "2026-12-31T01:26:25.886Z",
+      "searchScore": 30.042524,
+      "package": {
+        "name": "simple-netease-cloud-music",
+        "keywords": [
+          "网易云音乐",
+          "网易云 API",
+          "网易云 nodejs",
+          "Netease Cloud Music"
+        ],
+        "version": "0.5.2",
+        "description": "网易云音乐 API for node.js",
+        "sanitized_name": "simple-netease-cloud-music",
+        "publisher": {
+          "email": "surmon@foxmail.com",
+          "username": "surmon"
+        },
+        "maintainers": [
+          {
+            "email": "surmon@foxmail.com",
+            "username": "surmon"
+          }
+        ],
+        "license": "MIT",
+        "date": "2020-12-20T16:06:01.478Z",
+        "links": {
+          "homepage": "https://github.com/surmon-china/simple-netease-cloud-music#readme",
+          "repository": "git+https://github.com/surmon-china/simple-netease-cloud-music.git",
+          "bugs": "https://github.com/surmon-china/simple-netease-cloud-music/issues",
+          "npm": "https://www.npmjs.com/package/simple-netease-cloud-music"
+        }
+      },
+      "score": {
+        "final": 30.042524,
+        "detail": {
+          "popularity": 1,
+          "quality": 1,
+          "maintenance": 1
+        }
+      },
+      "flags": {
+        "insecure": 0
+      }
+    },
+    {
+      "downloads": {
+        "monthly": 223,
+        "weekly": 57
+      },
+      "dependents": "1",
+      "updated": "2026-12-29T16:16:28.289Z",
+      "searchScore": 29.318518,
+      "package": {
+        "name": "wonderful-bing-wallpaper",
+        "keywords": [
+          "bing",
+          "bing wallpaper",
+          "bing wallpaper api",
+          "daily-wallpaper",
+          "bing-daily-wallpaper",
+          "wonderful-bing-daily-wallpaper"
+        ],
+        "version": "0.3.4",
+        "description": "Simple bing daily wallpaper API lib for node.js",
+        "sanitized_name": "wonderful-bing-wallpaper",
+        "publisher": {
+          "email": "surmon@foxmail.com",
+          "username": "surmon"
+        },
+        "maintainers": [
+          {
+            "email": "surmon@foxmail.com",
+            "username": "surmon"
+          }
+        ],
+        "license": "MIT",
+        "date": "2020-03-28T14:49:29.400Z",
+        "links": {
+          "homepage": "https://github.com/surmon-china/wonderful-bing-wallpaper#readme",
+          "repository": "git+https://github.com/surmon-china/wonderful-bing-wallpaper.git",
+          "bugs": "https://github.com/surmon-china/wonderful-bing-wallpaper/issues",
+          "npm": "https://www.npmjs.com/package/wonderful-bing-wallpaper"
+        }
+      },
+      "score": {
+        "final": 29.318518,
+        "detail": {
+          "popularity": 1,
+          "quality": 1,
+          "maintenance": 1
+        }
+      },
+      "flags": {
+        "insecure": 0
+      }
+    },
+    {
+      "downloads": {
+        "monthly": 240,
+        "weekly": 50
+      },
+      "dependents": 0,
+      "updated": "2026-12-29T01:01:19.861Z",
+      "searchScore": 28.824152,
+      "package": {
+        "name": "veact",
+        "keywords": [
+          "React",
+          "React mutable state",
+          "React vue state",
+          "React composition API",
+          "React state library",
+          "Vue reactivity"
+        ],
+        "version": "1.0.0",
+        "description": "Mutable state enhancer library for React by @vue/reactivity",
+        "sanitized_name": "veact",
+        "publisher": {
+          "email": "surmon.me@gmail.com",
+          "username": "surmon"
+        },
+        "maintainers": [
+          {
+            "email": "surmon.me@gmail.com",
+            "username": "surmon"
+          }
+        ],
+        "license": "MIT",
+        "date": "2024-09-05T14:34:47.634Z",
+        "links": {
+          "homepage": "https://github.com/veactjs/veact",
+          "repository": "git+https://github.com/veactjs/veact.git",
+          "bugs": "https://github.com/veactjs/veact/issues",
+          "npm": "https://www.npmjs.com/package/veact"
+        }
+      },
+      "score": {
+        "final": 28.824152,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -411,7 +565,7 @@
       },
       "dependents": 0,
       "updated": "2026-12-26T11:56:14.523Z",
-      "searchScore": 29.7294,
+      "searchScore": 28.741528,
       "package": {
         "name": "@surmon/text-language-detector",
         "keywords": [
@@ -451,7 +605,7 @@
         }
       },
       "score": {
-        "final": 29.7294,
+        "final": 28.741528,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -464,166 +618,12 @@
     },
     {
       "downloads": {
-        "monthly": 299,
-        "weekly": 104
-      },
-      "dependents": "2",
-      "updated": "2026-12-24T01:21:19.935Z",
-      "searchScore": 29.709747,
-      "package": {
-        "name": "simple-netease-cloud-music",
-        "keywords": [
-          "网易云音乐",
-          "网易云 API",
-          "网易云 nodejs",
-          "Netease Cloud Music"
-        ],
-        "version": "0.5.2",
-        "description": "网易云音乐 API for node.js",
-        "sanitized_name": "simple-netease-cloud-music",
-        "publisher": {
-          "email": "surmon@foxmail.com",
-          "username": "surmon"
-        },
-        "maintainers": [
-          {
-            "email": "surmon@foxmail.com",
-            "username": "surmon"
-          }
-        ],
-        "license": "MIT",
-        "date": "2020-12-20T16:06:01.478Z",
-        "links": {
-          "homepage": "https://github.com/surmon-china/simple-netease-cloud-music#readme",
-          "repository": "git+https://github.com/surmon-china/simple-netease-cloud-music.git",
-          "bugs": "https://github.com/surmon-china/simple-netease-cloud-music/issues",
-          "npm": "https://www.npmjs.com/package/simple-netease-cloud-music"
-        }
-      },
-      "score": {
-        "final": 29.709747,
-        "detail": {
-          "popularity": 1,
-          "quality": 1,
-          "maintenance": 1
-        }
-      },
-      "flags": {
-        "insecure": 0
-      }
-    },
-    {
-      "downloads": {
-        "monthly": 223,
-        "weekly": 57
-      },
-      "dependents": "1",
-      "updated": "2026-12-29T16:16:28.289Z",
-      "searchScore": 29.149155,
-      "package": {
-        "name": "wonderful-bing-wallpaper",
-        "keywords": [
-          "bing",
-          "bing wallpaper",
-          "bing wallpaper api",
-          "daily-wallpaper",
-          "bing-daily-wallpaper",
-          "wonderful-bing-daily-wallpaper"
-        ],
-        "version": "0.3.4",
-        "description": "Simple bing daily wallpaper API lib for node.js",
-        "sanitized_name": "wonderful-bing-wallpaper",
-        "publisher": {
-          "email": "surmon@foxmail.com",
-          "username": "surmon"
-        },
-        "maintainers": [
-          {
-            "email": "surmon@foxmail.com",
-            "username": "surmon"
-          }
-        ],
-        "license": "MIT",
-        "date": "2020-03-28T14:49:29.400Z",
-        "links": {
-          "homepage": "https://github.com/surmon-china/wonderful-bing-wallpaper#readme",
-          "repository": "git+https://github.com/surmon-china/wonderful-bing-wallpaper.git",
-          "bugs": "https://github.com/surmon-china/wonderful-bing-wallpaper/issues",
-          "npm": "https://www.npmjs.com/package/wonderful-bing-wallpaper"
-        }
-      },
-      "score": {
-        "final": 29.149155,
-        "detail": {
-          "popularity": 1,
-          "quality": 1,
-          "maintenance": 1
-        }
-      },
-      "flags": {
-        "insecure": 0
-      }
-    },
-    {
-      "downloads": {
-        "monthly": 240,
-        "weekly": 50
+        "monthly": 254,
+        "weekly": 69
       },
       "dependents": 0,
-      "updated": "2026-12-29T01:01:19.861Z",
-      "searchScore": 28.461887,
-      "package": {
-        "name": "veact",
-        "keywords": [
-          "React",
-          "React mutable state",
-          "React vue state",
-          "React composition API",
-          "React state library",
-          "Vue reactivity"
-        ],
-        "version": "1.0.0",
-        "description": "Mutable state enhancer library for React by @vue/reactivity",
-        "sanitized_name": "veact",
-        "publisher": {
-          "email": "surmon.me@gmail.com",
-          "username": "surmon"
-        },
-        "maintainers": [
-          {
-            "email": "surmon.me@gmail.com",
-            "username": "surmon"
-          }
-        ],
-        "license": "MIT",
-        "date": "2024-09-05T14:34:47.634Z",
-        "links": {
-          "homepage": "https://github.com/veactjs/veact",
-          "repository": "git+https://github.com/veactjs/veact.git",
-          "bugs": "https://github.com/veactjs/veact/issues",
-          "npm": "https://www.npmjs.com/package/veact"
-        }
-      },
-      "score": {
-        "final": 28.461887,
-        "detail": {
-          "popularity": 1,
-          "quality": 1,
-          "maintenance": 1
-        }
-      },
-      "flags": {
-        "insecure": 0
-      }
-    },
-    {
-      "downloads": {
-        "monthly": 197,
-        "weekly": 60
-      },
-      "dependents": 0,
-      "updated": "2026-12-24T01:26:18.975Z",
-      "searchScore": 27.257784,
+      "updated": "2026-12-31T01:31:20.040Z",
+      "searchScore": 27.794895,
       "package": {
         "name": "emoji-233333",
         "keywords": [
@@ -656,7 +656,7 @@
         }
       },
       "score": {
-        "final": 27.257784,
+        "final": 27.794895,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -674,7 +674,7 @@
       },
       "dependents": "10",
       "updated": "2026-12-29T19:56:12.480Z",
-      "searchScore": 26.646702,
+      "searchScore": 26.801525,
       "package": {
         "name": "vue-drag-zone",
         "keywords": [
@@ -706,7 +706,7 @@
         }
       },
       "score": {
-        "final": 26.646702,
+        "final": 26.801525,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -724,7 +724,7 @@
       },
       "dependents": 0,
       "updated": "2026-12-30T14:46:27.854Z",
-      "searchScore": 25.983418,
+      "searchScore": 26.132128,
       "package": {
         "name": "naivebayes",
         "keywords": [],
@@ -748,7 +748,7 @@
         }
       },
       "score": {
-        "final": 25.983418,
+        "final": 26.132128,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -766,7 +766,7 @@
       },
       "dependents": 0,
       "updated": "2026-12-30T09:31:35.577Z",
-      "searchScore": 25.406908,
+      "searchScore": 25.561274,
       "package": {
         "name": "vuniversal",
         "keywords": [
@@ -797,7 +797,7 @@
         }
       },
       "score": {
-        "final": 25.406908,
+        "final": 25.561274,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -815,7 +815,7 @@
       },
       "dependents": 0,
       "updated": "2026-12-29T19:21:23.587Z",
-      "searchScore": 24.503874,
+      "searchScore": 24.646248,
       "package": {
         "name": "veact-use",
         "keywords": [
@@ -847,7 +847,7 @@
         }
       },
       "score": {
-        "final": 24.503874,
+        "final": 24.646248,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -865,7 +865,7 @@
       },
       "dependents": 0,
       "updated": "2026-12-30T19:06:32.266Z",
-      "searchScore": 17.892963,
+      "searchScore": 17.995369,
       "package": {
         "name": "vue-stacks-editor",
         "keywords": [
@@ -896,49 +896,7 @@
         }
       },
       "score": {
-        "final": 17.892963,
-        "detail": {
-          "popularity": 1,
-          "quality": 1,
-          "maintenance": 1
-        }
-      },
-      "flags": {
-        "insecure": 0
-      }
-    },
-    {
-      "downloads": {
-        "monthly": 36,
-        "weekly": 8
-      },
-      "dependents": 0,
-      "updated": "2026-12-30T09:31:32.831Z",
-      "searchScore": 17.171011,
-      "package": {
-        "name": "player.ts",
-        "keywords": [],
-        "version": "0.0.1",
-        "description": "",
-        "sanitized_name": "player-ts",
-        "publisher": {
-          "email": "surmon.me@gmail.com",
-          "username": "surmon"
-        },
-        "maintainers": [
-          {
-            "email": "surmon.me@gmail.com",
-            "username": "surmon"
-          }
-        ],
-        "license": "MIT",
-        "date": "2022-07-31T20:28:43.940Z",
-        "links": {
-          "npm": "https://www.npmjs.com/package/player.ts"
-        }
-      },
-      "score": {
-        "final": 17.171011,
+        "final": 17.995369,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -956,7 +914,7 @@
       },
       "dependents": 0,
       "updated": "2026-12-28T22:26:18.650Z",
-      "searchScore": 17.153675,
+      "searchScore": 17.37201,
       "package": {
         "name": "@fox-finder/base",
         "keywords": [],
@@ -983,7 +941,49 @@
         }
       },
       "score": {
-        "final": 17.153675,
+        "final": 17.37201,
+        "detail": {
+          "popularity": 1,
+          "quality": 1,
+          "maintenance": 1
+        }
+      },
+      "flags": {
+        "insecure": 0
+      }
+    },
+    {
+      "downloads": {
+        "monthly": 36,
+        "weekly": 8
+      },
+      "dependents": 0,
+      "updated": "2026-12-30T09:31:32.831Z",
+      "searchScore": 17.275335,
+      "package": {
+        "name": "player.ts",
+        "keywords": [],
+        "version": "0.0.1",
+        "description": "",
+        "sanitized_name": "player-ts",
+        "publisher": {
+          "email": "surmon.me@gmail.com",
+          "username": "surmon"
+        },
+        "maintainers": [
+          {
+            "email": "surmon.me@gmail.com",
+            "username": "surmon"
+          }
+        ],
+        "license": "MIT",
+        "date": "2022-07-31T20:28:43.940Z",
+        "links": {
+          "npm": "https://www.npmjs.com/package/player.ts"
+        }
+      },
+      "score": {
+        "final": 17.275335,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -996,25 +996,25 @@
     }
   ],
   "downloads": {
-    "vue-codemirror": 21461155,
     "vue-quill-editor": 16837660,
+    "vue-codemirror": 21461155,
     "vue-awesome-swiper": 29335985,
     "vue-video-player": 5173774,
     "@videojs-player/vue": 2675700,
     "@videojs-player/react": 111256,
     "mongodb-data-api": 74453,
     "vue-touch-ripple": 85816,
-    "@surmon/text-language-detector": 359,
     "simple-netease-cloud-music": 14939,
     "wonderful-bing-wallpaper": 8932,
     "veact": 8940,
+    "@surmon/text-language-detector": 359,
     "emoji-233333": 10842,
     "vue-drag-zone": 19252,
     "naivebayes": 5238,
     "vuniversal": 3174,
     "veact-use": 3615,
     "vue-stacks-editor": 416,
-    "player.ts": 543,
-    "@fox-finder/base": 777
+    "@fox-finder/base": 777,
+    "player.ts": 543
   }
 }

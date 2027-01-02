@@ -2,12 +2,12 @@
   "packages": [
     {
       "downloads": {
-        "monthly": 1094652,
-        "weekly": 193499
+        "monthly": 1065679,
+        "weekly": 191017
       },
       "dependents": "663",
-      "updated": "2027-01-01T08:08:58.492Z",
-      "searchScore": 76.913864,
+      "updated": "2027-01-02T06:41:55.534Z",
+      "searchScore": 76.42801,
       "package": {
         "name": "vue-codemirror",
         "keywords": [
@@ -39,7 +39,7 @@
         }
       },
       "score": {
-        "final": 76.913864,
+        "final": 76.42801,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -56,8 +56,8 @@
         "weekly": 33928
       },
       "dependents": "884",
-      "updated": "2027-01-01T08:09:21.134Z",
-      "searchScore": 74.77402,
+      "updated": "2027-01-02T06:40:11.504Z",
+      "searchScore": 73.17401,
       "package": {
         "name": "vue-quill-editor",
         "keywords": [
@@ -91,7 +91,7 @@
         }
       },
       "score": {
-        "final": 74.77402,
+        "final": 73.17401,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -104,12 +104,12 @@
     },
     {
       "downloads": {
-        "monthly": 195232,
-        "weekly": 38809
+        "monthly": 185495,
+        "weekly": 33369
       },
       "dependents": "526",
-      "updated": "2027-01-01T08:02:01.684Z",
-      "searchScore": 69.931816,
+      "updated": "2027-01-02T06:43:53.537Z",
+      "searchScore": 69.81783,
       "package": {
         "name": "vue-awesome-swiper",
         "keywords": [
@@ -142,7 +142,7 @@
         }
       },
       "score": {
-        "final": 69.931816,
+        "final": 69.81783,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -160,7 +160,7 @@
       },
       "dependents": "209",
       "updated": "2027-01-01T08:07:39.269Z",
-      "searchScore": 66.58955,
+      "searchScore": 66.92257,
       "package": {
         "name": "vue-video-player",
         "keywords": [
@@ -193,7 +193,7 @@
         }
       },
       "score": {
-        "final": 66.58955,
+        "final": 66.92257,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -206,12 +206,12 @@
     },
     {
       "downloads": {
-        "monthly": 117072,
-        "weekly": 21653
+        "monthly": 114109,
+        "weekly": 20709
       },
       "dependents": "35",
-      "updated": "2027-01-01T08:11:31.452Z",
-      "searchScore": 65.29608,
+      "updated": "2027-01-02T06:43:36.732Z",
+      "searchScore": 64.762115,
       "package": {
         "name": "@videojs-player/vue",
         "keywords": [
@@ -244,7 +244,7 @@
         }
       },
       "score": {
-        "final": 65.29608,
+        "final": 64.762115,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -262,7 +262,7 @@
       },
       "dependents": "4",
       "updated": "2026-12-28T15:56:26.141Z",
-      "searchScore": 48.721466,
+      "searchScore": 48.975906,
       "package": {
         "name": "@videojs-player/react",
         "keywords": [
@@ -295,7 +295,7 @@
         }
       },
       "score": {
-        "final": 48.721466,
+        "final": 48.975906,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -313,7 +313,7 @@
       },
       "dependents": "2",
       "updated": "2026-12-29T00:16:17.727Z",
-      "searchScore": 44.09961,
+      "searchScore": 44.224667,
       "package": {
         "name": "mongodb-data-api",
         "keywords": [
@@ -344,7 +344,7 @@
         }
       },
       "score": {
-        "final": 44.09961,
+        "final": 44.224667,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -362,7 +362,7 @@
       },
       "dependents": "6",
       "updated": "2026-12-30T20:26:31.874Z",
-      "searchScore": 34.96396,
+      "searchScore": 34.81377,
       "package": {
         "name": "vue-touch-ripple",
         "keywords": [
@@ -393,7 +393,7 @@
         }
       },
       "score": {
-        "final": 34.96396,
+        "final": 34.81377,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -411,7 +411,7 @@
       },
       "dependents": "2",
       "updated": "2026-12-31T01:26:25.886Z",
-      "searchScore": 30.52844,
+      "searchScore": 30.397306,
       "package": {
         "name": "simple-netease-cloud-music",
         "keywords": [
@@ -443,7 +443,7 @@
         }
       },
       "score": {
-        "final": 30.52844,
+        "final": 30.397306,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -461,7 +461,7 @@
       },
       "dependents": "1",
       "updated": "2026-12-29T16:16:28.289Z",
-      "searchScore": 30.16543,
+      "searchScore": 30.203564,
       "package": {
         "name": "wonderful-bing-wallpaper",
         "keywords": [
@@ -495,7 +495,59 @@
         }
       },
       "score": {
-        "final": 30.16543,
+        "final": 30.203564,
+        "detail": {
+          "popularity": 1,
+          "quality": 1,
+          "maintenance": 1
+        }
+      },
+      "flags": {
+        "insecure": 0
+      }
+    },
+    {
+      "downloads": {
+        "monthly": 240,
+        "weekly": 50
+      },
+      "dependents": 0,
+      "updated": "2026-12-29T01:01:19.861Z",
+      "searchScore": 29.274527,
+      "package": {
+        "name": "veact",
+        "keywords": [
+          "React",
+          "React mutable state",
+          "React vue state",
+          "React composition API",
+          "React state library",
+          "Vue reactivity"
+        ],
+        "version": "1.0.0",
+        "description": "Mutable state enhancer library for React by @vue/reactivity",
+        "sanitized_name": "veact",
+        "publisher": {
+          "email": "surmon.me@gmail.com",
+          "username": "surmon"
+        },
+        "maintainers": [
+          {
+            "email": "surmon.me@gmail.com",
+            "username": "surmon"
+          }
+        ],
+        "license": "MIT",
+        "date": "2024-09-05T14:34:47.634Z",
+        "links": {
+          "homepage": "https://github.com/veactjs/veact",
+          "repository": "git+https://github.com/veactjs/veact.git",
+          "bugs": "https://github.com/veactjs/veact/issues",
+          "npm": "https://www.npmjs.com/package/veact"
+        }
+      },
+      "score": {
+        "final": 29.274527,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -513,7 +565,7 @@
       },
       "dependents": 0,
       "updated": "2026-12-26T11:56:14.523Z",
-      "searchScore": 29.2064,
+      "searchScore": 29.080946,
       "package": {
         "name": "@surmon/text-language-detector",
         "keywords": [
@@ -553,59 +605,7 @@
         }
       },
       "score": {
-        "final": 29.2064,
-        "detail": {
-          "popularity": 1,
-          "quality": 1,
-          "maintenance": 1
-        }
-      },
-      "flags": {
-        "insecure": 0
-      }
-    },
-    {
-      "downloads": {
-        "monthly": 240,
-        "weekly": 50
-      },
-      "dependents": 0,
-      "updated": "2026-12-29T01:01:19.861Z",
-      "searchScore": 29.191746,
-      "package": {
-        "name": "veact",
-        "keywords": [
-          "React",
-          "React mutable state",
-          "React vue state",
-          "React composition API",
-          "React state library",
-          "Vue reactivity"
-        ],
-        "version": "1.0.0",
-        "description": "Mutable state enhancer library for React by @vue/reactivity",
-        "sanitized_name": "veact",
-        "publisher": {
-          "email": "surmon.me@gmail.com",
-          "username": "surmon"
-        },
-        "maintainers": [
-          {
-            "email": "surmon.me@gmail.com",
-            "username": "surmon"
-          }
-        ],
-        "license": "MIT",
-        "date": "2024-09-05T14:34:47.634Z",
-        "links": {
-          "homepage": "https://github.com/veactjs/veact",
-          "repository": "git+https://github.com/veactjs/veact.git",
-          "bugs": "https://github.com/veactjs/veact/issues",
-          "npm": "https://www.npmjs.com/package/veact"
-        }
-      },
-      "score": {
-        "final": 29.191746,
+        "final": 29.080946,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -623,7 +623,7 @@
       },
       "dependents": 0,
       "updated": "2026-12-31T01:31:20.040Z",
-      "searchScore": 28.244455,
+      "searchScore": 28.123133,
       "package": {
         "name": "emoji-233333",
         "keywords": [
@@ -656,7 +656,7 @@
         }
       },
       "score": {
-        "final": 28.244455,
+        "final": 28.123133,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -674,7 +674,7 @@
       },
       "dependents": "10",
       "updated": "2026-12-29T19:56:12.480Z",
-      "searchScore": 27.57573,
+      "searchScore": 27.61059,
       "package": {
         "name": "vue-drag-zone",
         "keywords": [
@@ -706,7 +706,7 @@
         }
       },
       "score": {
-        "final": 27.57573,
+        "final": 27.61059,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -724,7 +724,7 @@
       },
       "dependents": 0,
       "updated": "2026-12-30T14:46:27.854Z",
-      "searchScore": 26.920626,
+      "searchScore": 27.061213,
       "package": {
         "name": "naivebayes",
         "keywords": [],
@@ -748,7 +748,7 @@
         }
       },
       "score": {
-        "final": 26.920626,
+        "final": 27.061213,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -766,7 +766,7 @@
       },
       "dependents": 0,
       "updated": "2026-12-30T09:31:35.577Z",
-      "searchScore": 25.914665,
+      "searchScore": 25.762907,
       "package": {
         "name": "vuniversal",
         "keywords": [
@@ -797,7 +797,7 @@
         }
       },
       "score": {
-        "final": 25.914665,
+        "final": 25.762907,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -815,7 +815,7 @@
       },
       "dependents": 0,
       "updated": "2026-12-29T19:21:23.587Z",
-      "searchScore": 25.358192,
+      "searchScore": 25.390251,
       "package": {
         "name": "veact-use",
         "keywords": [
@@ -847,7 +847,7 @@
         }
       },
       "score": {
-        "final": 25.358192,
+        "final": 25.390251,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -865,7 +865,7 @@
       },
       "dependents": 0,
       "updated": "2026-12-30T19:06:32.266Z",
-      "searchScore": 18.538353,
+      "searchScore": 18.635164,
       "package": {
         "name": "vue-stacks-editor",
         "keywords": [
@@ -896,7 +896,7 @@
         }
       },
       "score": {
-        "final": 18.538353,
+        "final": 18.635164,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -914,7 +914,7 @@
       },
       "dependents": 0,
       "updated": "2026-12-28T22:26:18.650Z",
-      "searchScore": 17.593554,
+      "searchScore": 17.643444,
       "package": {
         "name": "@fox-finder/base",
         "keywords": [],
@@ -941,7 +941,7 @@
         }
       },
       "score": {
-        "final": 17.593554,
+        "final": 17.643444,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -959,7 +959,7 @@
       },
       "dependents": 0,
       "updated": "2026-12-30T09:31:32.831Z",
-      "searchScore": 17.514174,
+      "searchScore": 17.411608,
       "package": {
         "name": "player.ts",
         "keywords": [],
@@ -983,7 +983,7 @@
         }
       },
       "score": {
-        "final": 17.514174,
+        "final": 17.411608,
         "detail": {
           "popularity": 1,
           "quality": 1,
@@ -996,21 +996,21 @@
     }
   ],
   "downloads": {
-    "vue-codemirror": 21522922,
-    "vue-quill-editor": 16848574,
-    "vue-awesome-swiper": 29346952,
-    "vue-video-player": 5177351,
-    "@videojs-player/vue": 2683046,
-    "@videojs-player/react": 111635,
-    "mongodb-data-api": 74546,
-    "vue-touch-ripple": 85845,
-    "simple-netease-cloud-music": 14954,
-    "wonderful-bing-wallpaper": 8989,
-    "@surmon/text-language-detector": 388,
+    "vue-codemirror": 21543083,
+    "vue-quill-editor": 16850559,
+    "vue-awesome-swiper": 29349479,
+    "vue-video-player": 5177894,
+    "@videojs-player/vue": 2684873,
+    "@videojs-player/react": 111765,
+    "mongodb-data-api": 74563,
+    "vue-touch-ripple": 85852,
+    "simple-netease-cloud-music": 14955,
+    "wonderful-bing-wallpaper": 8991,
     "veact": 8945,
-    "emoji-233333": 10905,
+    "@surmon/text-language-detector": 396,
+    "emoji-233333": 10906,
     "vue-drag-zone": 19254,
-    "naivebayes": 5243,
+    "naivebayes": 5244,
     "vuniversal": 3175,
     "veact-use": 3622,
     "vue-stacks-editor": 418,
